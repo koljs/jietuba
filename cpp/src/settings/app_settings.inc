@@ -232,6 +232,7 @@ SETTING(clipboard_emoji_strip_open, "clipboard/emoji_strip_open", bool, true, In
 SETTING(clipboard_emoji_recent, "clipboard/emoji_recent", QStringList, {}, Internal, Gen, Gen)
 SETTING(clipboard_starter_groups_seeded, "clipboard/starter_groups_seeded", bool, false, Internal, Gen, Gen)
 SETTING(clipboard_open_position, "clipboard/open_position", QString, "cursor", Import, Gen, Gen)
+SETTING(clipboard_edge_dock, "clipboard/edge_dock", bool, true, Import, Gen, Gen)
 SETTING(clipboard_move_to_top_on_paste, "clipboard/move_to_top_on_paste", bool, true, Import, Gen, Gen)
 SETTING(clipboard_hide_grouped_in_history, "clipboard/hide_grouped_in_history", bool, false, Import, Gen, Gen)
 // Where an item added to a group goes: "top" or "bottom" of the group.
